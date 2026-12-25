@@ -1,0 +1,279 @@
+:root {
+  --bg: #080d18;
+  --card: #111a2b;
+  --card2: #18243a;
+  --v: #a78bfa;
+  --c: #22d3ee;
+  --g: #4ade80;
+  --t: #f1f5ff;
+  --line: #26334d;
+  color-scheme: dark;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background:
+    radial-gradient(900px 420px at 15% 0, #231b47, transparent), var(--bg);
+  color: var(--t);
+  font:
+    16px/1.6 "Segoe UI",
+    system-ui,
+    sans-serif;
+}
+main {
+  max-width: 1100px;
+  margin: auto;
+  padding: 32px 18px;
+}
+.narrow {
+  max-width: 880px;
+}
+a {
+  color: var(--c);
+  text-decoration: none;
+}
+h1 {
+  font-size: clamp(2rem, 6vw, 3.6rem);
+  line-height: 1.15;
+  margin: 8px 0;
+}
+.hero h1 {
+  background: linear-gradient(90deg, var(--v), var(--c));
+  -webkit-background-clip: text;
+  color: transparent;
+}
+.sub {
+  font-size: 1.3rem;
+  margin: 0;
+}
+h2 {
+  font-size: 1.15rem;
+  margin: 28px 0 8px;
+}
+.stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+}
+.stats li {
+  background: #111a2bb3;
+  backdrop-filter: blur(8px);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 8px 18px;
+}
+.stats b {
+  font-size: 1.5rem;
+  margin-right: 4px;
+}
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 28px 0 20px;
+}
+input,
+select {
+  background: var(--card);
+  color: var(--t);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 11px;
+  font: inherit;
+}
+input {
+  flex: 1;
+  min-width: 220px;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(280px, 100%), 1fr));
+  gap: 16px;
+}
+.card {
+  display: flex;
+  flex-direction: column;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 20px;
+  color: var(--t);
+  transition: 0.2s;
+}
+.card:hover,
+.card:focus-visible {
+  border-color: var(--v);
+  transform: translateY(-3px);
+}
+.card[hidden] {
+  display: none;
+}
+.card h3 {
+  margin: 6px 0;
+}
+.card p {
+  flex: 1;
+  color: #b8c2da;
+}
+.num {
+  color: var(--v);
+  font-weight: 600;
+}
+.badge {
+  font-style: normal;
+  font-size: 0.8rem;
+  border: 1px solid;
+  border-radius: 20px;
+  padding: 2px 10px;
+  margin-left: 8px;
+}
+.Beginner {
+  color: var(--g);
+}
+.Intermediate {
+  color: var(--c);
+}
+.Advanced {
+  color: var(--v);
+}
+.btn {
+  display: inline-block;
+  background: #1c2842;
+  color: var(--t);
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  padding: 7px 14px;
+  font: inherit;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+.btn:hover {
+  border-color: var(--c);
+}
+.panel {
+  background: #0c1322;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  overflow: auto;
+}
+.bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: space-between;
+  align-items: center;
+  background: var(--card);
+  padding: 10px 14px;
+}
+pre {
+  margin: 0;
+  padding: 12px;
+  font:
+    14px/1.55 "Cascadia Code",
+    Consolas,
+    monospace;
+}
+.highlighttable {
+  border-collapse: collapse;
+}
+.linenos pre {
+  color: #66728f;
+  text-align: right;
+  user-select: none;
+}
+.k {
+  color: var(--v);
+}
+.s {
+  color: var(--g);
+}
+.f {
+  color: var(--c);
+}
+pre .c {
+  color: #7d89a6;
+}
+pre .n {
+  color: #fbbf24;
+}
+.term pre {
+  color: #c9f7d8;
+  overflow: auto;
+  max-height: 520px;
+}
+.ok {
+  color: var(--g);
+}
+.bad,
+.issue {
+  color: #fbbf24;
+}
+.note {
+  color: #8f9bb8;
+  font-size: 0.9rem;
+}
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 32px;
+}
+html {
+  scroll-behavior: smooth;
+}
+.top {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: space-between;
+  max-width: 1100px;
+  margin: auto;
+  padding: 16px 18px;
+  border-bottom: 1px solid var(--line);
+}
+.top a {
+  margin-right: 18px;
+}
+.top .logo {
+  font-weight: 700;
+  font-size: 1.2rem;
+  color: var(--v);
+}
+.hero {
+  padding: 30px 0;
+}
+.btn.main {
+  background: linear-gradient(90deg, var(--v), var(--c));
+  color: var(--bg);
+  font-weight: 700;
+  border: 0;
+  padding: 11px 22px;
+}
+.code {
+  display: flex;
+  overflow: auto;
+}
+.code pre {
+  margin: 0;
+}
+.nums {
+  color: #66728f;
+  text-align: right;
+  user-select: none;
+}
+.bar {
+  background: var(--card2);
+}
+.warn {
+  color: #fbbf24;
+}
+.pager {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 32px;
+}

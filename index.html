@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="icon" href="data:," />
+    <title>PyCasebook - The Python Assignment Archive</title>
+  </head>
+  <body>
+    <nav class="top">
+      <a class="logo" href="index.html">PyCasebook</a
+      ><span
+        ><a href="index.html">Home</a
+        ><a href="index.html#all">All Assignments</a
+        ><a href="index.html#about">About</a></span
+      >
+    </nav>
+    <main>
+      <header class="hero">
+        <h1>Explore the World of Python</h1>
+        <p>
+          PyCasebook is an archive of 20 Python assignments with their original
+          code and sample output.
+        </p>
+        <a class="btn main" href="#all">Explore Assignments</a>
+      </header>
+      <ul class="stats" id="stats"></ul>
+      <h2 id="all">All assignments</h2>
+      <div class="filters">
+        <input
+          id="q"
+          type="search"
+          placeholder="Search by title or topic"
+          aria-label="Search"
+        /><select id="topic" aria-label="Topic">
+          <option value="">All topics</option></select
+        ><select id="level" aria-label="Difficulty">
+          <option value="">All levels</option>
+          <option>Beginner</option>
+          <option>Intermediate</option>
+          <option>Advanced</option></select
+        ><button class="btn" id="clear">Clear filters</button>
+      </div>
+      <div class="grid" id="grid"></div>
+      <p id="empty" hidden>
+        No assignment matches. Use Clear filters to see all of them.
+      </p>
+      <h2 id="about">About</h2>
+      <p>
+        Built with HTML, CSS and JavaScript. The sample outputs were recorded in
+        advance, so no Python runs in the browser.
+      </p>
+    </main>
+    <script src="assets/js/assignments.js"></script>
+    <script src="assets/js/app.js"></script>
+  </body>
+</html>
